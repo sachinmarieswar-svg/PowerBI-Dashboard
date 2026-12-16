@@ -2,10 +2,10 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
   "metadata": {
     "type": "SemanticModel",
-    "displayName": "003utkarsh"
+    "displayName": "utkarsh_uat.1"
   },
   "config": {
     "version": "2.0",
-    "logicalId": "6ada7f16-84aa-42e4-a65a-4a37f97496de"
+    "logicalId": "e85ea478-bcbd-48ad-81b2-93169fab894b"
   }
 }
